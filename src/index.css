@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #06060c;
+  --color-surface: #0d0e18;
+  --color-surface-elevated: #141625;
+  --color-accent: #ff69b4;
+  --color-accent-soft: rgba(255, 105, 180, 0.16);
+  --color-ink: #f5f5f7;
+  --color-ink-muted: #a1a1b5;
+  --color-ink-subtle: #6e7089;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: #06060c;
+    color: #f5f5f7;
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #06060c;
+    letter-spacing: 0.008em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ff69b4;
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.universe-radial-wash {
+  background:
+    radial-gradient(65% 50% at 72% 24%, rgba(255, 105, 180, 0.09) 0%, rgba(255, 105, 180, 0) 68%),
+    radial-gradient(50% 45% at 18% 72%, rgba(99, 102, 241, 0.07) 0%, rgba(99, 102, 241, 0) 70%);
+}
